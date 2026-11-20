@@ -8,21 +8,37 @@ the main project. We cannot give you any advice or technical support for third-p
 
 ## Applications provided by the projectM team
 
-These applications are developed by the core projectM team as open-source projects and supported via the gitHub project
-pages:
+These applications are developed by the core projectM team as open-source projects and supported via the GitHub project
+pages. They are development previews, which are not feature-complete and may have bugs, as projectM is currently
+undergoing heavy development.
 
-- [Standalone Application](https://github.com/projectM-visualizer/projectm/releases)  
-  Available for Windows, macOS and Linux. Requires the latest
+- [Standalone Application](https://github.com/projectM-visualizer/frontend-sdl-cpp/releases) (projectMSDL 2.0 pre-release)  
+  Available for Windows, macOS and Linux (also as `.deb` and `.tar.gz`). Requires the latest
   [Microsoft Visual C++ redistributable package](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
-  to run on Windows.
+  to run on Windows. Report issues in the [frontend-sdl2](https://github.com/projectM-visualizer/frontend-sdl2/issues)
+  repository.
 - [Steam Release](https://store.steampowered.com/app/1358800/projectM_Music_Visualizer/)  
-  Available for Windows, macOS and Linux. It's free and doesn't require Steam to be running. This app is basically the
-  same as the standalone version.
-- [Standalone Qt Application](https://github.com/projectM-visualizer/projectm/releases)  
-  An alternative user interface built with Qt that has a preset playlist manager, preset rating support and a
-  configuration dialog. Currently only works on Linux using PulseAudio for retrieving audio data.
-- [Music.app Plugin](https://github.com/projectM-visualizer/projectm/releases/)  
-  A visualization plug-in for the macOS Music app.
+  Available for Windows, macOS and Linux. It's free and doesn't require Steam to be running. On Windows and Linux, it's
+  the same as the standalone development preview; the macOS version is still the old 3.1.12 release.
+- [Standalone Rust Application](https://github.com/projectM-visualizer/frontend-sdl-rust/releases/tag/v0.1.0)  
+  Development preview for macOS (signed).
+- [Windows Store App](https://www.microsoft.com/store/apps/9NDCVH0VCWJN)  
+  For Windows and Xbox. Still the old 3.1.12 release. Report issues in the
+  [frontend-uwp](https://github.com/projectM-visualizer/frontend-uwp/issues) repository.
+- [Music.app Plugin](https://github.com/kblaschke/frontend-music-plug-in/releases/tag/v3.0-pre1)  
+  A visualization plug-in for the macOS Music app. Currently only available as an _unsigned_ development preview.
+- [Standalone Qt Application](https://github.com/projectM-visualizer/frontend-qt)  
+  Qt-based (Qt5/Qt6) desktop apps for Linux with [PipeWire](https://pipewire.org/),
+  [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and JACK audio backends, with a preset playlist
+  manager, preset rating support and a configuration dialog. Available as source code, requires libprojectM 4.x.
+- [GStreamer Plugin](https://github.com/projectM-visualizer/gst-projectm/)  
+  Visualizer element for GStreamer pipelines.
+
+Source code and other resources, mostly aimed at developers:
+
+- [Library source code](https://github.com/projectM-visualizer/projectm/)
+- [ALSA, XMMS, Winamp, JACK](https://sourceforge.net/projects/projectm/files/) (legacy 2.x sources for historic
+  purposes, unmaintained since 2012)
 
 ## Applications by third-party developers
 
@@ -31,7 +47,7 @@ standalone visualizer or part of a larger application. All these sources are mai
 involved in projectM core development and some of these apps might even be closed source or commercial products.
 
 - [Brew](https://formulae.brew.sh/formula/projectm)  
-  Homebrew package for macOS. Contains the standalone version above. Also comes with the development files.
+  Homebrew package for macOS. Still the old 3.1.12 release. Also comes with the development files.
 - [Android Standalone App](https://play.google.com/store/apps/details?id=com.psperl.prjM)  
   Available in the Google Play Store, this app can visualize audio played on most modern Android devices. It is
   available as an ad-supported free version and an ad-free paid version. The apps are being developed and published by
@@ -66,5 +82,10 @@ involved in projectM core development and some of these apps might even be close
   Android music visualizer powered by projectM 4 and optimized for phones, tablets, and TVs. 
   Supports playback and microphone input visualization. 
   Integrates media controls and now-playing information from most modern media players. Free and ad-free.
+- [projectM-iOS](https://apps.apple.com/us/app/projectm-ios/id6833037520) (iPhone and iPad)  
+  Music visualizer for iOS and iPadOS 26 or later, using libprojectM and the Milkdrop presets. Visualizes audio shared
+  from other apps (system/app content capture), the microphone or a built-in reference track. Free, with an optional
+  in-app preset library. Open source ([source code](https://github.com/Coastrnaut/projectm-ios)); please report issues
+  in its [issue tracker](https://github.com/Coastrnaut/projectm-ios/issues).
 
 If you know of any other application using projectM that's missing in the list, feel free to add it.
