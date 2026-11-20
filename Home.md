@@ -67,7 +67,7 @@ other things.
 
 The pages below will help you get an overview of the projectM architecture, roadmap and guidelines.
 
-- [Getting started with projectM development](Getting-started-with-projectM) - Read this first if you're new to projectM
+- [Getting started with projectM development](Getting-Started-With-projectM-Development) - Read this first if you're new to projectM
   and/or OSS development in general.
 - [Architectural overview](projectM-Architecture)
 - [Coding and contribution guidelines](projectM-Developer-Guidelines)
