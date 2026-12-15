@@ -48,7 +48,7 @@ involved in projectM core development and some of these apps might even be close
 
 - [Brew](https://formulae.brew.sh/formula/projectm)  
   Homebrew package for macOS. Still the old 3.1.12 release. Also comes with the development files.
-- [Cometfly](https://play.google.com/store/apps/details?id=com.hyphen05.cometfly) (Android)  
+- [Cometfly](https://play.google.com/store/apps/details?id=com.hyphen05.cometfly) (Google Play)  
   Cometfly is a Material 3 Expressive MilkDrop visualizer for Android, optimized for phones, foldables, tablets and
   TVs. It's focused on being user friendly and well designed whilst still giving power users a rich feature set. It
   visualizes music playing in any app on your device, or music from another device via the microphone. Built with
