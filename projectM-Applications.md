@@ -48,13 +48,6 @@ involved in projectM core development and some of these apps might even be close
 
 - [Brew](https://formulae.brew.sh/formula/projectm)  
   Homebrew package for macOS. Still the old 3.1.12 release. Also comes with the development files.
-- [Cometfly](https://play.google.com/store/apps/details?id=com.hyphen05.cometfly) (Google Play)  
-  Cometfly is a Material 3 Expressive MilkDrop visualizer for Android, optimized for phones, foldables, tablets and
-  TVs. It's focused on being user friendly and well designed whilst still giving power users a rich feature set. It
-  visualizes music playing in any app on your device, or music from another device via the microphone. Built with
-  projectM 4, it has a solid library, with playlists, thumbnails, and easy discovery of popular preset packs you can
-  download in the app. It's free with no ads, and an optional one-time purchase unlocks more features and fine
-  grained controls.
 - [Android Standalone App](https://play.google.com/store/apps/details?id=com.psperl.prjM)  
   Available in the Google Play Store, this app can visualize audio played on most modern Android devices. It is
   available as an ad-supported free version and an ad-free paid version. The apps are being developed and published by
@@ -94,5 +87,10 @@ involved in projectM core development and some of these apps might even be close
   from other apps (system/app content capture), the microphone or a built-in reference track. Free, with an optional
   in-app preset library. Open source ([source code](https://github.com/Coastrnaut/projectm-ios)); please report issues
   in its [issue tracker](https://github.com/Coastrnaut/projectm-ios/issues).
+- [Cometfly](https://play.google.com/store/apps/details?id=com.hyphen05.cometfly) (Google Play)  
+  Material 3 Expressive MilkDrop visualizer for Android, optimized for phones, foldables, tablets and TVs. Visualizes
+  music playing in any app on your device, or music from another device via the microphone. Built with projectM 4. Has
+  playlists, thumbnails, and popular preset packs you can download in the app. Free with no ads, with an optional
+  one-time purchase for more features.
 
 If you know of any other application using projectM that's missing in the list, feel free to add it.
